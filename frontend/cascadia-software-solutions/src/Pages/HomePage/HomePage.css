@@ -1,0 +1,16 @@
+.middle {
+    padding-top: 75px;
+    background: linear-gradient(135deg, #007bff, #00cc99);
+}
+
+.middle-one{
+    display: flex;
+    height: 500px;
+    justify-content: center;
+}
+
+.middle-two {
+    display: flex;
+    justify-content: space-between;
+
+}

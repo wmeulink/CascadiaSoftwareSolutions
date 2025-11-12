@@ -1,0 +1,51 @@
+.testimonials {
+    background-color: #f9f9f9; /* Light background for contrast */
+    padding: 2rem;
+    border-radius: 8px;
+}
+
+.testimonials h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #333; /* Darker text color for improved readability */
+}
+
+.testimonial-list {
+    display: grid; /* Use grid layout for responsive design */
+    grid-template-columns: repeat(2, 1fr); /* 2 columns on larger screens */
+    gap: 1rem; /* Space between cards */
+    padding: 0; 
+}
+
+.testimonial-card {
+    background-color: white; /* White card for testimonials */
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    padding: 1.5rem;
+    display: flex; /* Flex for image and text alignment */
+    align-items: center;
+}
+
+.testimonial-image {
+    width: 80px; /* Image size */
+    height: 80px; /* Maintain aspect ratio */
+    border-radius: 50%; /* Circular image */
+    margin-right: 1rem; /* Space between image and text */
+}
+
+.testimonial-feedback {
+    font-style: italic; /* Italicize feedback for emphasis */
+    color: #555; /* Softer text color for feedback */
+}
+
+.testimonial-name {
+    margin-top: 0.5rem; /* Margin separation */
+    color: #777; /* Softer color for name */
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .testimonial-list {
+        grid-template-columns: 1fr; /* 1 column on smaller screens */
+    }
+}

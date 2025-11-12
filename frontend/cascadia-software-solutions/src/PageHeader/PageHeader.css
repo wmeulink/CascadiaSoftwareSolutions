@@ -1,0 +1,9 @@
+.container {
+    background-color: grey;
+    color: white;
+    margin-top: '20px';
+}
+
+h1 {
+    font-size: 80px;
+}
